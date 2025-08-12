@@ -1,0 +1,207 @@
+:root {
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    
+    /* Colores del poncho salteño */
+    --Bordo-Salteno: #6b0f1a;
+    --Beige: #e6d5bb;
+    --Negro: #1c1c1c;
+    --Blanco: #ffffff;
+}
+
+/* Reseteado */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Nav y Encabezado */
+header {
+    background-color: var(--Bordo-Salteno);
+    color: var(--Blanco);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em;
+}
+
+nav ul {
+    display: flex;
+    gap: 1.5em;
+    list-style: none;
+}
+
+nav a {
+    color: var(--Blanco);
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+/* Hero */
+
+.hero {
+    min-height: 60vh; /* Cambio de height a min-height */
+    background-color: var(--Bordo-Salteno);
+    color: var(--Beige);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2em;
+    /*gap: 1rem; Espacio Uniforme entre los elementos que lo agrego  */
+}
+
+.hero h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5em;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 1em;
+}
+
+.hero .btn {
+    background-color: var(--Beige);
+    color: var(--Bordo-Salteno);
+    padding: 0.8em 1.5em;
+    border: none;
+    border-radius: 0.3125rem;  /* 5px */
+    cursor: pointer;
+    font-weight: bold;  /* Agregado para el negrita */
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease;
+    display: inline-block;  /* Agregado para respete el padding  */
+}
+
+.hero .btn:hover {
+    background-color: #c9b48a; /* un beige mas oscuro para hover */ 
+}
+
+@media (max-width: 40rem) {
+    .hero {
+        padding: 1.5rem;
+    }
+
+    .hero h2 {
+        font-size: 1.75rem;
+    }
+
+    .hero p {
+        font-size: 1.1rem;
+    }
+
+    .hero .btn {
+        font-size: 1rem;
+        padding: 0.7em 1.2em;
+    }
+}
+
+/* Menu Destacado */ 
+
+.menu-destacado {
+    padding: 2em;
+    text-align: center;
+    background-color: var(--Beige);
+    color: var(--Negro);
+}
+
+.tarjetas {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.25rem; /* 20px mas o menos */ 
+}
+
+.tarjeta {
+    width: 30%;
+    max-width: 20rem; /* 320px Aproximadamente*/
+    margin-bottom: 1.5rem;
+    background: var(--Blanco);
+    padding: 1rem;
+    border-radius: 0.625rem;  /* 10px */
+    box-shadow: 0 0.3rem 0.6rem rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 12rem; /* Altura fija */
+    object-fit: cover;
+    border-radius: 0.625rem; /* 10px */
+    display: block;
+    margin-bottom: 0.75rem;
+}
+
+/* Bloque de Promocion */
+.promocion {
+    background-color: var(--Bordo-Salteno);
+    color: var(--Beige);
+    text-align: center;
+    padding: 1em;
+    font-size: 1.2rem;
+}
+
+/* Promociones del dia */
+.promociones-dia {
+    padding: 2em;
+    background-color: var(--Blanco);
+    color: var(--Negro);
+}
+
+.grid-promos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1em;
+}
+
+.promo {
+    background: var(--Beige);
+    padding: 1em;
+    border-radius: 0.3125rem; /* 5px */
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Contacto */
+.contacto {
+    padding: 2em;
+    text-align: center;
+    background-color: var(--Beige);
+}
+
+/* Ajuste boton en contacto para evitar superposicion */
+.contacto .btn {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.8em 1.5em;
+    border-radius: 0.3125rem;
+    background-color: var(--Bordo-Salteno);
+    color: var(--Blanco);
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+}
+
+.contacto .btn:hover {
+    background-color: #4a0a11;
+}
+
+/* Pie de pagina */
+
+footer {
+    background-color: var(--Negro);
+    color: var(--Blanco);
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+}
